@@ -1,4 +1,4 @@
-# Task 2: Personal Finance Manager
+# Personal Finance Manager
 
 A budgeting system with expense tracking, categories and reporting dashboards, in two parts:
 
