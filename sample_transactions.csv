@@ -1,0 +1,153 @@
+date,category,description,amount,payment_method
+2026-07-01,Salary,Monthly salary,45000,Bank transfer
+2026-07-02,Rent,Flat rent,12000,Bank transfer
+2026-07-03,Emergency fund,Transfer to savings account,3000,Bank transfer
+2026-07-03,SIP investment,Index fund SIP,7000,Bank transfer
+2026-07-04,Groceries,Weekly groceries,1160,UPI
+2026-07-05,Transport,"Metro, train and auto",570,UPI
+2026-07-06,Dining out,Cafe,480,UPI
+2026-07-07,Utilities,Electricity bill,920,UPI
+2026-07-08,Shopping,Clothes and household,1430,Card
+2026-07-09,Utilities,Mobile and broadband,850,Card
+2026-07-10,Dining out,Cafe,560,UPI
+2026-07-11,Groceries,Weekly groceries,1080,UPI
+2026-07-12,Transport,"Metro, train and auto",760,UPI
+2026-07-13,Entertainment,Weekend outing,560,UPI
+2026-07-14,Dining out,Food delivery,490,UPI
+2026-07-15,Health,Pharmacy and check-up,1250,Card
+2026-07-18,Groceries,Weekly groceries,1200,UPI
+2026-07-19,Transport,"Metro, train and auto",690,UPI
+2026-07-20,Dining out,Dinner with friends,660,UPI
+2026-07-21,Shopping,Clothes and household,1060,Card
+2026-07-22,Entertainment,Movie,820,UPI
+2026-07-23,Dining out,Food delivery,570,UPI
+2026-07-24,Groceries,Weekly groceries,1330,UPI
+2026-07-25,Transport,"Metro, train and auto",570,UPI
+2026-07-26,Dining out,Food delivery,730,UPI
+2026-08-01,Salary,Monthly salary,45000,Bank transfer
+2026-08-02,Rent,Flat rent,12000,Bank transfer
+2026-08-03,Emergency fund,Transfer to savings account,3000,Bank transfer
+2026-08-03,SIP investment,Index fund SIP,7000,Bank transfer
+2026-08-04,Groceries,Weekly groceries,1320,UPI
+2026-08-05,Transport,"Metro, train and auto",650,UPI
+2026-08-06,Dining out,Food delivery,630,UPI
+2026-08-07,Utilities,Electricity bill,1200,UPI
+2026-08-08,Shopping,Clothes and household,1600,Card
+2026-08-09,Utilities,Mobile and broadband,850,Card
+2026-08-10,Dining out,Dinner with friends,550,UPI
+2026-08-11,Groceries,Weekly groceries,1300,UPI
+2026-08-12,Transport,"Metro, train and auto",560,UPI
+2026-08-13,Entertainment,Weekend outing,600,UPI
+2026-08-14,Dining out,Cafe,540,UPI
+2026-08-15,Health,Pharmacy and check-up,1640,Card
+2026-08-18,Groceries,Weekly groceries,1030,UPI
+2026-08-19,Transport,"Metro, train and auto",610,UPI
+2026-08-20,Dining out,Cafe,640,UPI
+2026-08-21,Shopping,Clothes and household,1580,Card
+2026-08-22,Entertainment,Streaming subscription,550,UPI
+2026-08-23,Dining out,Cafe,840,UPI
+2026-08-24,Groceries,Weekly groceries,1300,UPI
+2026-08-25,Transport,"Metro, train and auto",560,UPI
+2026-08-26,Dining out,Food delivery,530,UPI
+2026-09-01,Salary,Monthly salary,45000,Bank transfer
+2026-09-02,Rent,Flat rent,12000,Bank transfer
+2026-09-03,Emergency fund,Transfer to savings account,3000,Bank transfer
+2026-09-03,SIP investment,Index fund SIP,7000,Bank transfer
+2026-09-04,Groceries,Weekly groceries,1280,UPI
+2026-09-05,Transport,"Metro, train and auto",600,UPI
+2026-09-06,Dining out,Dinner with friends,760,UPI
+2026-09-07,Utilities,Electricity bill,1220,UPI
+2026-09-08,Shopping,Clothes and household,1590,Card
+2026-09-09,Utilities,Mobile and broadband,850,Card
+2026-09-10,Dining out,Cafe,750,UPI
+2026-09-11,Groceries,Weekly groceries,1030,UPI
+2026-09-12,Transport,"Metro, train and auto",680,UPI
+2026-09-13,Entertainment,Weekend outing,750,UPI
+2026-09-14,Dining out,Dinner with friends,660,UPI
+2026-09-15,Health,Pharmacy and check-up,1380,Card
+2026-09-17,Freelance,Research writing project,6000,Bank transfer
+2026-09-18,Groceries,Weekly groceries,1290,UPI
+2026-09-19,Transport,"Metro, train and auto",720,UPI
+2026-09-20,Dining out,Food delivery,600,UPI
+2026-09-21,Shopping,Clothes and household,1310,Card
+2026-09-22,Entertainment,Streaming subscription,870,UPI
+2026-09-23,Dining out,Cafe,930,UPI
+2026-09-24,Groceries,Weekly groceries,1030,UPI
+2026-09-25,Transport,"Metro, train and auto",690,UPI
+2026-09-26,Dining out,Food delivery,540,UPI
+2026-10-01,Salary,Monthly salary,45000,Bank transfer
+2026-10-02,Rent,Flat rent,12000,Bank transfer
+2026-10-03,Emergency fund,Transfer to savings account,3000,Bank transfer
+2026-10-03,SIP investment,Index fund SIP,7000,Bank transfer
+2026-10-04,Groceries,Weekly groceries,1230,UPI
+2026-10-05,Transport,"Metro, train and auto",680,UPI
+2026-10-06,Dining out,Food delivery,800,UPI
+2026-10-07,Utilities,Electricity bill,960,UPI
+2026-10-08,Shopping,Festive shopping,3220,Card
+2026-10-09,Utilities,Mobile and broadband,850,Card
+2026-10-10,Dining out,Dinner with friends,540,UPI
+2026-10-11,Groceries,Weekly groceries,1150,UPI
+2026-10-12,Transport,"Metro, train and auto",660,UPI
+2026-10-13,Entertainment,Weekend outing,910,UPI
+2026-10-14,Dining out,Cafe,560,UPI
+2026-10-15,Health,Pharmacy and check-up,1200,Card
+2026-10-18,Groceries,Weekly groceries,1310,UPI
+2026-10-19,Transport,"Metro, train and auto",590,UPI
+2026-10-20,Dining out,Cafe,850,UPI
+2026-10-21,Shopping,Festive shopping,3020,Card
+2026-10-22,Entertainment,Streaming subscription,540,UPI
+2026-10-23,Dining out,Dinner with friends,720,UPI
+2026-10-24,Groceries,Weekly groceries,1040,UPI
+2026-10-25,Transport,"Metro, train and auto",740,UPI
+2026-10-26,Dining out,Cafe,720,UPI
+2026-11-01,Salary,Monthly salary,45000,Bank transfer
+2026-11-02,Rent,Flat rent,12000,Bank transfer
+2026-11-03,Emergency fund,Transfer to savings account,3000,Bank transfer
+2026-11-03,SIP investment,Index fund SIP,7000,Bank transfer
+2026-11-04,Groceries,Weekly groceries,1050,UPI
+2026-11-05,Transport,"Metro, train and auto",560,UPI
+2026-11-06,Dining out,Cafe,810,UPI
+2026-11-07,Utilities,Electricity bill,930,UPI
+2026-11-08,Shopping,Festive shopping,2570,Card
+2026-11-09,Utilities,Mobile and broadband,850,Card
+2026-11-10,Dining out,Dinner with friends,980,UPI
+2026-11-11,Groceries,Weekly groceries,1140,UPI
+2026-11-12,Transport,"Metro, train and auto",740,UPI
+2026-11-13,Entertainment,Movie,610,UPI
+2026-11-14,Dining out,Dinner with friends,950,UPI
+2026-11-15,Health,Pharmacy and check-up,1680,Card
+2026-11-16,Freelance,Research writing project,8000,Bank transfer
+2026-11-18,Groceries,Weekly groceries,1240,UPI
+2026-11-19,Transport,"Metro, train and auto",730,UPI
+2026-11-20,Dining out,Dinner with friends,550,UPI
+2026-11-21,Shopping,Festive shopping,3460,Card
+2026-11-22,Entertainment,Streaming subscription,570,UPI
+2026-11-23,Dining out,Dinner with friends,760,UPI
+2026-11-24,Groceries,Weekly groceries,1340,UPI
+2026-11-25,Transport,"Metro, train and auto",630,UPI
+2026-11-26,Dining out,Food delivery,910,UPI
+2026-12-01,Salary,Monthly salary,45000,Bank transfer
+2026-12-02,Rent,Flat rent,12000,Bank transfer
+2026-12-03,Emergency fund,Transfer to savings account,3000,Bank transfer
+2026-12-03,SIP investment,Index fund SIP,7000,Bank transfer
+2026-12-04,Groceries,Weekly groceries,1130,UPI
+2026-12-05,Transport,"Metro, train and auto",590,UPI
+2026-12-06,Dining out,Food delivery,840,UPI
+2026-12-07,Utilities,Electricity bill,940,UPI
+2026-12-08,Shopping,Clothes and household,1180,Card
+2026-12-09,Utilities,Mobile and broadband,850,Card
+2026-12-10,Dining out,Cafe,740,UPI
+2026-12-11,Groceries,Weekly groceries,1200,UPI
+2026-12-12,Transport,"Metro, train and auto",660,UPI
+2026-12-13,Entertainment,Movie,840,UPI
+2026-12-14,Dining out,Cafe,830,UPI
+2026-12-15,Health,Pharmacy and check-up,1070,Card
+2026-12-18,Groceries,Weekly groceries,1200,UPI
+2026-12-19,Transport,"Metro, train and auto",650,UPI
+2026-12-20,Dining out,Dinner with friends,1000,UPI
+2026-12-21,Shopping,Clothes and household,1150,Card
+2026-12-22,Entertainment,Movie,510,UPI
+2026-12-23,Dining out,Dinner with friends,710,UPI
+2026-12-24,Groceries,Weekly groceries,1250,UPI
+2026-12-25,Transport,"Metro, train and auto",690,UPI
+2026-12-26,Dining out,Food delivery,620,UPI
